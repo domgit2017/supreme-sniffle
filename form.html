@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>form</title>
+  <link rel="stylesheet" href="styles/form.css">
+</head>
+
+<body>
+  <main>
+    <h2>Please fill all the details correctly!</h2>
+    <P>Please pay registration fee of one thousand shillings to submit the application.</P>
+    <form action="index.php" method="post">
+
+      <h3>Personal details</h3>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="first name" required>
+      <input type="text" id="name" placeholder="second name" required><br><br>
+
+      <label for="bday">Date of birth:</label>
+      <input type="date" id="bday" required><br><br>
+
+      <label for="school">Former school:</label>
+      <input type="text" id="school" placeholder="school name" required><br><br>
+
+      <label for="quantity">Grade / Unit / Class:</label>
+      <input type="number" id="quantity" required value="1" min="1" max="9"><br>
+
+      <h3>Parent / Guardian details</h3>
+
+      <label for="title">Title:</label>
+
+      <label for="Hon.">Hon.</label>
+      <input type="radio" id="Hon." value="Hon." name="title">
+      <label for="Mr.">Mr.</label>
+      <input type="radio" id="Mr." value="Mr." name="title">
+      <label for="Ms.">Ms.</label>
+      <input type="radio" id="Ms." value="Ms." name="title"><br><br>
+
+      <label for="name">Name:</label>
+      <input type="text" id="name" placeholder="first name" required>
+      <input type="text" id="name" placeholder="second name" required><br><br>
+
+      <label for="tel">Contacts:</label>
+      <input type="tel" id="tel" placeholder="0123-456-789" pattern="[0-9]{4}-[0-9]{3}-[0-9]{3}" required><br><br>
+
+      <label for="mail">Email address:</label>
+      <input type="text" id="email" placeholder="youremail@gmail.com" required><br><br>
+
+      <label for="town">Town:</label>
+      <input type="town" id="town" placeholder="local town" required><br><br>
+
+      <label for="payment">Payment:</label>
+
+      <select id="payment">
+        <option value="Mpesa">Mpesa</option>
+        <option value="Visa">Visa</option>
+        <option value="Mastercard">Mastercard</option>
+      </select><br><br><br><br><br><br>
+
+      <input id="reset" type="reset">
+      <input id="submit" type="submit">
+    </form>
+  </main>
+
+  <p id="info">
+   Our curriculum usually focuses on CBC, Christian values, or early play-based learning.
+   We offer services often including daycare, daycare-to-primary care, and sometimes boarding, depending on the specific location and parental / guardian requirements. Our focus emphasizes holistic child development (learning, playing, growing). For more specific information on the institution, you can check their admission details.
+  </p>
+
+</body>
+
+</html>

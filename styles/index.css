@@ -1,0 +1,107 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+header {
+  background-color: lightgray;
+  padding: 20px;
+}
+
+h1 {
+  color: black;
+  text-align: center;
+}
+
+.navbar {
+  background-color: black;
+  text-align: center;
+}
+
+h3 {
+  margin-right: 50px;
+  color: black;
+  text-align: center;
+}
+
+.navbar a {
+  padding: 20px;
+  text-decoration: none;
+  display: inline-block;
+  color: white;
+}
+
+.navbar a:hover {
+  background-color: rgb(74, 89, 83);
+}
+
+aside {
+  width: 40%;
+  float: left;
+  padding: 10px;
+}
+
+section {
+  width: 30%;
+  float: left;
+  padding: 10px;
+}
+
+article {
+  width: 30%;
+  float: left;
+  padding: 10px;
+}
+
+.apply {
+  height: 80px;
+  clear: both;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+}
+
+#button {
+  background-color: rgb(193, 240, 142);
+  width: 200px;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: none;
+  margin-left: 20px;
+}
+
+#button:hover {
+  background-color: rgb(135, 250, 137);
+  cursor: pointer;
+}
+
+#marquee {
+  height: 40px;
+  background-color: rgb(244, 242, 236);
+  padding: 10px;
+  color: rgb(228, 7, 44);
+}
+
+footer {
+  height: 100px;
+  clear: both;
+  background-color: lightblue;
+  display: flex;
+  flex-direction: column;
+  text-align: center;
+  justify-content: center;
+  line-height: 25px;
+}
+
+footer a{
+  text-decoration: none;
+  color: black;
+}
+
+footer a:hover {
+  color: green;
+}

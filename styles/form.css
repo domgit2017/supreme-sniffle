@@ -1,0 +1,63 @@
+body {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+}
+
+main {
+  color: black;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: 10px;
+  height: 800px;
+  width: 600px;
+  background-color: rgb(233, 250, 244);
+  opacity: 0.8;
+}
+
+h2 {
+  background-color: rgb(125, 242, 125);
+  border-radius: 4px;
+  padding: 10px;
+}
+
+#info {
+  background-image: url(../images/KCAU.webp);
+  background-position: center;
+  border-radius: 10px;
+  padding: 10px;
+  height: 600px;
+  width: 600px;
+  position: fixed;
+  top: 5px;
+  right: 0px;
+  color: rgb(63, 2, 42);
+  font-weight: bold;
+  line-height: 30px;
+}
+
+#reset {
+  padding: 10px 15px;
+  background-color: rgb(99, 244, 244);
+  width: 100px;
+  border-radius: 8px;
+  border: none;
+  margin-left: 100px;
+}
+
+#submit {
+  padding: 10px 15px;
+  background-color: rgb(14, 220, 141);
+  width: 100px;
+  border-radius: 8px;
+  border: none;
+}
+
+#reset:hover,
+#submit:hover {
+  background-color: rgb(103, 204, 247);
+  cursor: pointer;
+}
